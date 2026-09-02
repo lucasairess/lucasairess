@@ -49,6 +49,23 @@ I care a lot about code that is **clean**, **readable** and **easy to maintain**
 
 ## ⭐ Highlighted projects
 
+### 🥊 Treine com João — MVP full stack para um cliente real
+
+Uma plataforma para organizar a presença digital e a operação de um personal de Muay Thai, do primeiro contato à confirmação do pagamento.
+
+**O que construí**
+- Site responsivo, matrícula e aula experimental
+- Dashboard do treinador e portal do aluno
+- Contratos, aceite autenticado e documentos privados
+- Integrações com Supabase, Asaas, Resend e Vercel
+- Identidade visual e documentação para continuidade
+
+👉 [Conheça o projeto em produção](https://www.treinecomjoao.com.br/)
+
+> O código permanece privado para proteger os materiais e a operação do cliente.
+
+---
+
 ### 💸 FinanceFlow – Personal finance dashboard
 
 A small app to help organize personal finances, with a clean and easy-to-read interface.
